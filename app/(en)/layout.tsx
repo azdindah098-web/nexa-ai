@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import "./globals.css";
+import "../globals.css";
 
 export const metadata: Metadata = {
   title: "NEXA AI — Your AI Workforce",
@@ -7,9 +7,9 @@ export const metadata: Metadata = {
     "NEXA AI builds and runs AI services: documents, data and automation. Phase 1 foundation site.",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function EnglishRootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ar" dir="rtl">
+    <html lang="en" dir="ltr">
       <body className="min-h-screen bg-ink text-[#E8ECF6] antialiased">{children}</body>
     </html>
   );
