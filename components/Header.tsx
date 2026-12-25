@@ -31,6 +31,12 @@ export default function Header({ c, base }: { c: Content; base: string }) {
             {c.nav.pricing}
           </Link>
           <Link
+            className="rounded-lg px-3 py-2 text-white/70 hover:bg-white/5 hover:text-white"
+            href={`${base === "/" ? "" : base}/contact`}
+          >
+            {c.nav.contact}
+          </Link>
+          <Link
             className="ms-1 rounded-lg border border-line px-3 py-2 text-white/70 hover:border-brand/50 hover:text-white"
             href={c.nav.switchHref}
           >

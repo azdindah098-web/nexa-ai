@@ -21,7 +21,8 @@ export interface Content {
   dir: "rtl" | "ltr";
   brand: string;
   tagline: string;
-  nav: { home: string; products: string; pricing: string; switchLabel: string; switchHref: string };
+  nav: { home: string; products: string; pricing: string; contact: string; switchLabel: string; switchHref: string };
+  contact: { title: string; sub: string; emailLabel: string; email: string; emailNote: string; formTitle: string; name: string; emailField: string; message: string; send: string; sending: string; ok: string; err: string; note: string };
   labels: { output: string; testPrice: string; currency: string };
   home: {
     eyebrow: string;
@@ -69,8 +70,25 @@ const ar: Content = {
   dir: "rtl",
   brand: "NEXA AI",
   tagline: "Your AI Workforce",
-  nav: { home: "الرئيسية", products: "المنتجات", pricing: "الأثمنة", switchLabel: "EN", switchHref: "/en" },
+  nav: { home: "الرئيسية", products: "المنتجات", pricing: "الأثمنة", contact: "تواصل", switchLabel: "EN", switchHref: "/en" },
   labels: { output: "المخرَج", testPrice: "الثمن التجريبي", currency: "دولار" },
+  contact: {
+    title: "تواصل",
+    sub: "وصف لينا المهمة اللي عندك، وكنجاوبك داخل 48 ساعة.",
+    emailLabel: "البريد الإلكتروني",
+    email: "azdindah098@gmail.com",
+    emailNote: "كنجاوبو من نفس العنوان داخل 48 ساعة، من الاثنين للجمعة.",
+    formTitle: "ولا صيفط رسالة من هنا",
+    name: "الاسم",
+    emailField: "البريد ديالك",
+    message: "المهمة أو السؤال",
+    send: "صيفط الرسالة",
+    sending: "كنصيفط...",
+    ok: "وصلت الرسالة. غادي نجاوبك داخل 48 ساعة.",
+    err: "ما وصلاتش الرسالة. عاود المحاولة، ولا صيفط بريد مباشر للعنوان اللي فوق.",
+    note: "الرسالة كتوصل مباشرة للبريد ديال الشركة عبر خدمة Web3Forms المجانية. ما كنجمعوش بيانات زايدة.",
+  },
+
   home: {
     eyebrow: "NEXA AI — فريق ذكاء اصطناعي للشركات والأفراد",
     title: "خدمات ذكاء اصطناعي كتنجز المهمة، ماشي غير اقتراحات",
@@ -197,8 +215,25 @@ const en: Content = {
   dir: "ltr",
   brand: "NEXA AI",
   tagline: "Your AI Workforce",
-  nav: { home: "Home", products: "Products", pricing: "Pricing", switchLabel: "AR", switchHref: "/" },
+  nav: { home: "Home", products: "Products", pricing: "Pricing", contact: "Contact", switchLabel: "AR", switchHref: "/" },
   labels: { output: "Output", testPrice: "Test price", currency: "$" },
+  contact: {
+    title: "Contact",
+    sub: "Describe the task you have and we answer within 48 hours.",
+    emailLabel: "Email",
+    email: "azdindah098@gmail.com",
+    emailNote: "We reply from the same address within 48 hours, Monday to Friday.",
+    formTitle: "Or send a message from here",
+    name: "Name",
+    emailField: "Your email",
+    message: "The task or the question",
+    send: "Send message",
+    sending: "Sending...",
+    ok: "Message received. We answer within 48 hours.",
+    err: "The message did not go through. Try again, or email the address above directly.",
+    note: "Messages go straight to the company inbox through Web3Forms, a free service. We do not collect extra data.",
+  },
+
   home: {
     eyebrow: "NEXA AI — an AI workforce for companies and individuals",
     title: "AI services that finish the job, not just suggest it",
